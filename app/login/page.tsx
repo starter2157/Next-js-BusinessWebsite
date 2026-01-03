@@ -22,6 +22,7 @@ export default function LoginPage() {
     } else {
       setUsername("")
       setPassword("")
+      document.getElementById("username")?.focus()
       setError(true)
     }
   };
@@ -34,17 +35,17 @@ export default function LoginPage() {
         src="/images/Factory.jpg"
       />
 
-      <div className="absolute inset-0 flex flex-col justify-center items-center max-w-xl mx-auto text-center">
-        <h1 className="space-y-8 font-black italic text-white text-3xl sm:text-5xl md:text-9xl md:leading-tight">
+      <div className="font-[Rubik] absolute inset-0 flex flex-col justify-center items-center max-w-xl mx-auto text-center">
+        <h1 className="space-y-8 font-black italic text-white text-8xl sm:text-9xl">
           <span className="text-sky-300">Dee</span>-Ice
         </h1>
-        <p className="font-normal text-white text-base md:text-lg lg:text-xl">
+        <p className="font-normal text-white text-lg md:text-xl">
           Pathio Chumphon Ice Factory
         </p>
-        <p className="font-normal text-white text-base md:text-lg lg:text-xl">
+        <p className="font-normal text-white text-lg md:text-xl">
           105/6 Chumko, Pathio, Chumphon Thailand
         </p>
-        <p className="font-normal text-white text-base md:text-lg lg:text-xl">
+        <p className="font-normal text-white text-lg md:text-xl">
           Tel: 077-591-616
         </p>
         <form onSubmit={handleSubmit}>

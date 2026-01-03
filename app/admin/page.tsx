@@ -31,14 +31,37 @@ export default function AdminPage() {
   }, [loading, isLogin, router])
 
   if (loading) {
-    return <div>Loading...</div>
-  }
+    return (
+    <div className='w-screen h-screen flex justify-center items-center'>
+      Loading...
+    </div>
+  )}
 
   if (!isLogin) {
     return null
   }
 
   return (
-    <h1>Hello</h1>
+    <div className="bg-linear-to-t from-amber-100 to-blue-300 relative h-screen w-screen">
+      <div className='flex justify-between items-end px-20 py-10'>
+        <a href="#" className='font-[Rubik] text-4xl font-bold'>Dee-Ice</a>
+        <div id="Gap" className='flex text-lg font-normal gap-x-[30px]'>
+          <a href="#">สินค้า</a>
+          <a href="#">ลูกน้อง</a>
+          <a href="#">ร้านค้า</a>
+          <a href="#">รายรับรายจ่าย</a>
+        </div>
+      </div>
+      <div className='my-[80px] relative flex flex-col justify-center items-center'>
+        <h1 className='font-medium text-5xl mb-10'>ระบบบัญชีโรงงานน้ำแข็งปะทิว</h1>
+        <div className='flex gap-[20px]'>
+          <button className='font-bold bg-black text-white py-3 px-4 rounded-3xl text-lg'>เพิ่มค่าใช้จ่าย</button>
+          <button className='font-bold bg-black text-white py-3 px-4 rounded-3xl text-lg'>เพิ่มรายรับ</button>
+        </div>
+      </div>
+      <div>
+        
+      </div>
+    </div>
   )
 }
